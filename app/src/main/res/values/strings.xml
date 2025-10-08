@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">My Application 1</string>
+
+    <string-array name="dropdownList">
+        <item>Dice</item>
+        <item>BMI</item>
+    </string-array>
+
+    <string-array name="numberOfDice">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+</resources>
